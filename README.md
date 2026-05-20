@@ -1,16 +1,18 @@
-## Hi there 👋
 
-<!--
-**rodlcs/rodlcs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Tech Stack
 
-Here are some ideas to get you started:
+### Frontend
+![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript)
+![React](https://img.shields.io/badge/React-000?style=for-the-badge&logo=react)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Backend
+![Node.js](https://img.shields.io/badge/Node.js-000?style=for-the-badge&logo=node.js)
+![Express.js](https://img.shields.io/badge/Express.js-000?style=for-the-badge&logo=express)
+![Python](https://img.shields.io/badge/Python-000?style=for-the-badge&logo=python)
+
+### Database
+![SQL](https://img.shields.io/badge/SQL-000?style=for-the-badge&logo=mysql)
+![HBase](https://img.shields.io/badge/HBase-000?style=for-the-badge&logo=apachehbase)
+
+### Data & Analytics
+![Power BI](https://img.shields.io/badge/Power_BI-000?style=for-the-badge&logo=powerbi)
